@@ -1,0 +1,64 @@
+{
+  "rules": [
+    {
+      "section_id": "advocacia_garcez_midia",
+      "keywords": ["advocacia garcez"],
+      "source_domains": []
+    },
+    {
+      "section_id": "comercio",
+      "keywords": ["varejo", "mercado e consumo", "comerciarios"],
+      "source_domains": []
+    },
+    {
+      "section_id": "bancario",
+      "keywords": ["itau", "santander", "bradesco", "brb", "cef", "bb", "bancarios", "banco"],
+      "source_domains": []
+    },
+    {
+      "section_id": "petroleo",
+      "keywords": ["petroleo", "petrobras", "petroleiros", "fup"],
+      "source_domains": []
+    },
+    {
+      "section_id": "urbanitario",
+      "keywords": ["agua", "energia", "saneamento", "urbanitario"],
+      "source_domains": []
+    },
+    {
+      "section_id": "movimento_sindical",
+      "keywords": ["movimento sindical", "oit", "direito do trabalho", "negociacao coletiva"],
+      "source_domains": []
+    },
+    {
+      "section_id": "direitos_humanos",
+      "keywords": ["direitos humanos", "imigracao", "migracao", "refugiados"],
+      "source_domains": []
+    },
+    {
+      "section_id": "privatizacoes",
+      "keywords": ["privatizacao", "privatizacoes"],
+      "source_domains": []
+    },
+    {
+      "section_id": "parlamento",
+      "keywords": ["camara dos deputados", "senado", "projeto de lei", "plenario"],
+      "source_domains": ["camara.leg.br", "senado.leg.br"]
+    },
+    {
+      "section_id": "governo_federal",
+      "keywords": ["governo federal", "ministerio", "decreto", "portaria"],
+      "source_domains": ["gov.br"]
+    },
+    {
+      "section_id": "cbtu",
+      "keywords": ["cbtu", "sindicato cbtu"],
+      "source_domains": []
+    },
+    {
+      "section_id": "mineracao",
+      "keywords": ["mineracao", "mineradora", "barragem"],
+      "source_domains": []
+    }
+  ]
+}

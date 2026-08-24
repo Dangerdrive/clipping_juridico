@@ -1,0 +1,19 @@
+{
+  "queries": [
+    {
+      "query": "Quais noticias trataram de negociacoes coletivas?",
+      "relevant_article_ids": ["a1"],
+      "section_id": "movimento_sindical"
+    },
+    {
+      "query": "Que decisoes afetaram trabalhadores bancarios?",
+      "relevant_article_ids": ["a2"],
+      "section_id": "bancario"
+    },
+    {
+      "query": "Houve noticias sobre direitos humanos e migracao?",
+      "relevant_article_ids": ["a5"],
+      "section_id": "direitos_humanos"
+    }
+  ]
+}
